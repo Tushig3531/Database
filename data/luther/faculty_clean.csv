@@ -1,0 +1,585 @@
+department,name,title,email_username,full_email,phone_ext,office
+Administrative Services,"Bailey, Andrew","Director of Budgeting, Financial Planning, and Analysis",bailan01,bailan01@luther.edu,1532,Main 203
+Administrative Services,"Christopher, Bridget","Administrative Assistant, Administrative Services",chribr03,chribr03@luther.edu,1507,Dahl Centennial Union 234
+Administrative Services,"Hetrick, Patti",Vice President for Finance and Administration,pattihetrick,pattihetrick@luther.edu,1507,Dahl Centennial Union 234D
+Admissions Office,"Barloon, Daphne",Admissions Application Coordinator,barlda01,barlda01@luther.edu,1440,Dahl Centennial Union 204B
+Admissions Office,"Beatty, Matt",Vice President for Enrollment Management,beattyma,beattyma@luther.edu,1835,Dahl Centennial Union 261J
+Admissions Office,"Bidne, Doreen",Administrative Assistant and Data Management Coordinator,bidnedor,bidnedor@luther.edu,2101,Dahl Centennial Union 204C
+Admissions Office,"Davis, Becca",Admissions Counselor,davire03,davire03@luther.edu,1429,Dahl Centennial Union 261B
+Admissions Office,"Dritzmith, Peder",Assistant Director of Admissions,peder,peder@luther.edu,1441,Dahl Centennial Union 261P
+Admissions Office,"Elliott, Michael",Associate Director of Admissions,elliotmi,elliotmi@luther.edu,1430,Chicago Regional Office
+Admissions Office,"Ferrie, Kathy",International Admissions Coordinator,ferrka01,ferrka01@luther.edu,1445,Dahl Centennial Union 261R
+Admissions Office,"Grinager, Abigail",Assistant Director of Admissions,grinab01,grinab01@luther.edu,1423,Dahl Centennial Union 261K
+Admissions Office,"Hellmark, Mary",Assistant Director of Admissions,hellma02,hellma02@luther.edu,1425,Dahl Centennial Union 261P
+Admissions Office,"Hermanson, Keely",Admissions Counselor,hermke02,hermke02@luther.edu,1398,
+Admissions Office,"Hilfer, Anna",Admissions Events Assistant Manager,hilfan01,hilfan01@luther.edu,1299,Dahl Centennial Union 261D
+Admissions Office,"Holub-Schultz, Aydan",Admissions Counselor,holuay01,holuay01@luther.edu,1442,Dahl Centennial Union 261Q
+Admissions Office,"Hunt, Karen",Senior Consultant for Admissions and Financial Aid,huntka01,huntka01@luther.edu,1433,Dahl Centennial Union 204D
+Admissions Office,"Mockler-Gjerde, Jenna",Associate Director of Admissions,mockje01,mockje01@luther.edu,1517,
+Admissions Office,"Rathbun, Misty",Admissions Data Entry and Communications Assistant,rathmi01,rathmi01@luther.edu,1412,Dahl Centennial Union 204B
+Admissions Office,"Soderstrom, Stacy",Director of International Admissions,sodest01,sodest01@luther.edu,1435,Dahl Centennial Union 261L
+Admissions Office,"Streed, Jason",Director of Admissions,streja01,streja01@luther.edu,1086,Dahl Centennial Union 261F
+Admissions Office,"Volz, Bethany","Admissions Visit Center, Assistant Manager",volzbe01,volzbe01@luther.edu,1783,Dahl Centennial Union 204
+Admissions Office,"Vorvick, Jana",Associate Dir of Admissions for Music Recruitment,jana,jana@luther.edu,1426,Dahl Centennial Union 261N
+Advancement,"Bond, Daina",Gift Management Coordinator,bondda01,bondda01@luther.edu,1516,Loyalty Hall 216
+Advancement,"Buckingham, Megan",Director of Alumni and Engagement,megan.buckingham,megan.buckingham@luther.edu,1180,Loyalty Hall 204
+Advancement,"Cotant, Michelle",Database Records Coordinator,michelle.cotant,michelle.cotant@luther.edu,1865,"Loyalty Hall, second floor"
+Advancement,"Duvall, Mary",Vice President for Advancement,mary.duvall,mary.duvall@luther.edu,1506,Loyalty Hall 207
+Advancement,"Frana, Chris",Director of Advancement Services and Systems Administrator,franachr,franachr@luther.edu,1523,Loyalty Hall 202
+Advancement,"Holland, Krista",Associate Director of Engagement,hollkr01,hollkr01@luther.edu,1524,Loyalty Hall Second Floor
+Advancement,"Hurst, Shelley",Alumni and Engagement Administrative Coordinator,shelley.hurst,shelley.hurst@luther.edu,1164,"Loyalty, second floor"
+Advancement,"Lester, David",Development Officer,david.lester,david.lester@luther.edu,1827,"Tucson, Az Regional Office"
+Advancement,"Lovell, Jeanie",Senior Director of Foundation and Government Relations,lovellje,lovellje@luther.edu,1512,Loyalty Hall 214
+Advancement,"Numedahl, Meleah",Assistant Director of Annual Giving,meleah.numedahl,meleah.numedahl@luther.edu,1024,Loyalty Hall 208
+Advancement,"Peter, Andrew",Director of Principal and Major Gifts,andrew.peter,andrew.peter@luther.edu,1515,Loyalty Hall 201
+Advancement,"Rachuy, Megan",Assistant Director of Advancement Communication,rachme01,rachme01@luther.edu,1513,
+Advancement,"Rettig, Mary Lynn",Senior Development Officer,mary.rettig,mary.rettig@luther.edu,1809,Cedar Rapids Regional Office
+Advancement,"Riley, Elaine",Director of Prospect Strategy and Research,elaine.riley,elaine.riley@luther.edu,1514,Omaha Regional Office
+Advancement,"Rustad, Haakon",Major Gifts and Donor Relations Manager,haakon.rustad,haakon.rustad@luther.edu,1525,Loyalty Hall 2nd Floor
+Advancement,"Scott, Allie",Director of Annual Giving and Campaigns,allie.scott,allie.scott@luther.edu,1100,Loyalty Hall 205
+Advancement,"Solheim, Elijah",Advancement Office Operations Coordinator,esolheim,esolheim@luther.edu,1509,Loyalty Hall 216
+Advancement,"Sorenson, Kelly",Director of Planned Giving and Major Gift Operations,kelly.sorenson,kelly.sorenson@luther.edu,1066,Loyalty Hall 209
+Advancement,"Spilde, Samantha",Development Officer,spilde,spilde@luther.edu,1511,Loyalty Hall 211
+Advancement,"Tomlin, Steph",Associate Director of Engagement,steph,steph@luther.edu,1084,Loyalty Hall 203
+Advancement,"Vsetecka, Rachel",Director of Donor Relations,vsetra01,vsetra01@luther.edu,1286,Loyalty Hall 210
+Advancement,"Wilensky, Heather",Development Officer,heather.wilensky,heather.wilensky@luther.edu,1518,"Iowa City, Ia Regional Office"
+Advancement,"Wood, Piper",Assistant Director of Engagement,piper.wood,piper.wood@luther.edu,1522,Loyalty Hall 206
+Art,"Crider, Destiny",Curator of Fine Arts Collection,cridde01,cridde01@luther.edu,2156,Koren 319
+Athletics,"Bailey, Amanda",Hd Wmn's Bball Coach & Ast AD for Stdnt Welllness & Compl,necham01,necham01@luther.edu,1584,Regents Center 213
+Athletics,"Bellrichard, Dan",Head Men's and Women's Bowling Coach,dan.bellrichard,dan.bellrichard@luther.edu,1724,Regents Center 105
+Athletics,"Berland, Paul",Assistant Men's & Women's Tennis Coach,berlpa01,berlpa01@luther.edu,,
+Athletics,"Bjornstal, Christine",Athletics Communication Director,bjorch01,bjorch01@luther.edu,1583,Regents Center 100
+Athletics,"Blanchard, Dave",Sports Information Temp,blanchda,blanchda@luther.edu,1586,
+Athletics,"Boyd, Jacob",Assistant Men's Basketball Coach/Staff Instructor in HPE,coachboyd,coachboyd@luther.edu,1612,Olson 243
+Athletics,"Carpenter, Adam",Associate Director of Athletics,adam.carpenter,adam.carpenter@luther.edu,1382,Regents Center 207
+Athletics,"Christensen, Ashley",Volleyball Assistant Coach,chrias01,chrias01@luther.edu,,
+Athletics,"Clark, Bruce",Interim Head Men's and Women's Track and Field Coach,clarbr03,clarbr03@luther.edu,1799,Regents Center 15
+Athletics,"Cooper, Kendra",Assist Sports Perform Coach and Dir of Legends Fitness Cntr,coopke01,coopke01@luther.edu,1360,
+Athletics,"Davenport, Carson",Asst Mn's Soccer Coach and Asst to the Assoc Athletic Direct,daveca01,daveca01@luther.edu,1671,Regents Center 230D
+Athletics,"Diaz, Arturo",Head Volleyball Coach & Hall Director,diazar01,diazar01@luther.edu,1607,Brunsdale Lounge
+Athletics,"DiFiore, Tyler",Wrestling Assistant Coach,difity01,difity01@luther.edu,1761,
+Athletics,"Draghi, Dominic",Assistant Men's and Women's Track and Field Coach-Throws,dragdo01,dragdo01@luther.edu,1577,Regents Center 15
+Athletics,"Finger, Sean",Assistant Football Coach,finger,finger@luther.edu,,Regents 11B
+Athletics,"Fjelstul, Scott",Head Men's Golf Coach,fjelstsc,fjelstsc@luther.edu,1575,Regents Center 16
+Athletics,"Franzen, Mark",Hd Mn's Bsktball Coach Asst Athletic Dir of Resource Dev,franma03,franma03@luther.edu,1588,Regents Center 216
+Athletics,"Garcia-Prats, Chris","Head Mn's Soccer Coach & Ast. AD for Div, Equity & Inclusio",garcch01,garcch01@luther.edu,1443,Regents Center 217B
+Athletics,"George, Henry",Assistant Baseball Coach,georhe02,georhe02@luther.edu,1611,
+Athletics,"Gray, Hollie",Head Women's Soccer Coach and Assistant Compliance Director,grayho01,grayho01@luther.edu,2161,Regents Center 217F
+Athletics,"Grier, Talia",Volleyball Assistant Coach,grieta01,grieta01@luther.edu,1496,
+Athletics,"Hartl, Renae",Head Softball Coach and Associate Director of Athletics,renae.hartl,renae.hartl@luther.edu,1244,Gerdin Fieldhouse 217
+Athletics,"Heryla, Peter",Assistant Tennis Coach and Athletics Facilities Assistant,herype01,herype01@luther.edu,1083,Regents Center 230A
+Athletics,"Hjelle, Tracy",Softball Coach Assistant,hjelletr,hjelletr@luther.edu,1575,Regents Center
+Athletics,"Holub-Schultz, Aydan",Women's Basketball Coach Assistant,holuay01,holuay01@luther.edu,1442,Dahl Centennial Union 261Q
+Athletics,"Huebner, Billy",Asst. Wrestling Coach/Athletic Dept Recruiting Coordinator,Coachbilly,Coachbilly@luther.edu,1761,Regents Center 220A
+Athletics,"Koch, Kari",Athletics Admin Assist and Assist to Athletics Director,kari.koch,kari.koch@luther.edu,1575,Regents Center 205
+Athletics,"Lee-Brown, Linnea",Assistant Men's and Women's Swim Coach,linnea,linnea@luther.edu,1821,Regents Center 10A
+Athletics,"Marlow, Dan",Student-Athlete Success Coordinator/Assistant Football Coach,marlowda,marlowda@luther.edu,2180,Regents Center 211
+Athletics,"Martin, Ryan",Men's and Women's Assistant Soccer Coach,martry01,martry01@luther.edu,,
+Athletics,"McMillan, Morgan",Women's Golf Assistant Coach,mcmimo01,mcmimo01@luther.edu,,
+Athletics,"Miller, Shane",Head Sports Performance Coach and Head Fball Strength Coach,millsh03,millsh03@luther.edu,1714,Regents Center 105C
+Athletics,"Mitchell, Dave",Head Wrestling Coach,mitcheda,mitcheda@luther.edu,1713,Olin 323
+Athletics,"Moran, Ryley",Pt Assistant Football Coach,moran,moran@luther.edu,1679,
+Athletics,"Moran, Ryley",Women's Golf Assistant Coach,moran,moran@luther.edu,1679,
+Athletics,"Murphy, Quinton",Coordinator for Football,murphyq,murphyq@luther.edu,1599,Regents Center 11C
+Athletics,"Nikkel, Bryan",Head Baseball Coach/Director of Athletic Facilities,bryan.nikkel,bryan.nikkel@luther.edu,1590,Regents Center 217E
+Athletics,"O'Gara, Jeffrey",Equipment Room Manager and Assistant Wrestling Coach,ogarajef,ogarajef@luther.edu,2649,Regents Center 26
+Athletics,"Olson, Teri",Associate Head Softball Coach and Coordinator of Social Medi,olsote01,olsote01@luther.edu,2141,Regents Center 217G
+Athletics,"Pasche, Steven",Head Men's Cross Cntry/Asst. Track & Field/Staff Instr. Hes,pascst01,pascst01@luther.edu,1589,Regents Center 209
+Athletics,"Pasche, Yarrow",Head Women's Cross Country/Asst Track & Field Coach,runxc,runxc@luther.edu,1282,Regents Center 212
+Athletics,"Pollard, Kimberlee",Assistant Volleyball Coach,pollki01,pollki01@luther.edu,1496,
+Athletics,"Prestemon, Lars",Assistant Fball Coach-Offense Coord,prestemon,prestemon@luther.edu,1613,Regents Center 11B
+Athletics,"Rustad, Haakon",Interim Women's Golf Coach,haakon.rustad,haakon.rustad@luther.edu,1525,Loyalty Hall 2nd Floor
+Athletics,"Sefrit, Brennan",Assistant Baseball Coach and Assist to Assoc Athletic Direct,sefrbr01,sefrbr01@luther.edu,2990,
+Athletics,"Shatek, Leon",Assistant Men's and Women's Bowling Coach,shatle01,shatle01@luther.edu,1729,
+Athletics,"Shearer, Alison",Assistant Women's Basketball Coach,sheaal01,sheaal01@luther.edu,1043,Dahl Centennial Union 124A
+Athletics,"Skinner, Alexander",Assistant Cross Country and Distrance Track Coach,skinal01,skinal01@luther.edu,1686,
+Athletics,"Smith, Ella",Assistant Women's Soccer Coach,smitel05,smitel05@luther.edu,,
+Athletics,"Springer-Doescher, Diana",Assistant Men's & Women's Swim Coach/Assistant Aquatics Dir.,spridi01,spridi01@luther.edu,1828,Regents Center 10A
+Athletics,"Strand, Adam",Hd Men's & Wmen's Tennis Coach,adamstrand,adamstrand@luther.edu,2181,Regents Center 217C
+Athletics,"Timmerman, Ryan",Head Women's Wrestling Coach,CoachTimmerman,CoachTimmerman@luther.edu,1701,Gerdin Fieldhouse
+Athletics,"Troche, Joe",Head Football Coach,troche,troche@luther.edu,1597,Regents Center 211E
+Athletics,"Whiles, Brad",Assistant Women's Soccer Coach/Assistant Equipment Room Mgr,whilbr01,whilbr01@luther.edu,1491,
+Athletics,"Willis, Khayleb",Coordinator for Football,kwillis,kwillis@luther.edu,1598,Regents Center 11C
+Athletics,"Wilson, Megan",Director of Athletics,megan.wilson,megan.wilson@luther.edu,1245,Gerdin Fieldhouse D207
+Athletics,"Witzke, Lisa",Regents Center Staff,witzkeli,witzkeli@luther.edu,1024,Regents Center
+Athletics,"Zander, Aaron","Hd Mw Swim Dive Coach, Dir Aquatics Cntr, Asst Dir Naa",aaron.zander,aaron.zander@luther.edu,1578,Regents Center 208
+Biology,"Baack, Eric",Professor of Biology,baacer01,baacer01@luther.edu,1087,Sampson Hoffland Lab 190G
+Biology,"Carlson, Scott",Professor of Biology,scottcarlson,scottcarlson@luther.edu,1552,Sampson Hoffland Lab 290G
+Biology,"Di Girolamo, Elle",Wildelife Health Technician,digiel01,digiel01@luther.edu,1702,
+Biology,"Eichinger, Mark",Associate Professor of Biology,eichma01,eichma01@luther.edu,1551,Sampson Hoffland Lab 290C
+Biology,"Einck, Michelle",Science Academic Administrative Assistant,einckmic,einckmic@luther.edu,1117,Sampson Hoffland Lab 231
+Biology,"Enos-Berlage, Jodi",Professor of Biology,enosbejo,enosbejo@luther.edu,1554,Sampson Hoffland Lab 290F
+Biology,"Fitton, Robert",Part-Time Technician,fittonro,fittonro@luther.edu,,
+Biology,"Fretham, Steph",Associate Professor of Biology,frethams,frethams@luther.edu,1555,Sampson Hoffland Lab 290H
+Biology,"Halse, Perry",Natural Areas Technician,halseper,halseper@luther.edu,1374,
+Biology,"Hiester, Brian",Associate Professor of Biology,hiesbr01,hiesbr01@luther.edu,1550,Sampson Hoffland Lab 290B
+Biology,"Kent, Cody",Assistant Professor of Biology,kentco01,kentco01@luther.edu,1258,
+Biology,"Koller, Adam",Temp Data Analyst,kollad01,kollad01@luther.edu,,
+Biology,"Larsen, Kirk",Professor of Biology,larsenkj,larsenkj@luther.edu,1558,Sampson Hoffland Lab 190E
+Biology,"McNicoll, Molly",Associate Professor in Biology and Natural Areas Manager,mcnimo01,mcnimo01@luther.edu,1257,Sampson Hoffland Lab 190C
+Biology,"Reding, Dawn",Professor of Biology,redida01,redida01@luther.edu,1700,Sampson Hoffland Lab 190A
+Biology,"Strand, Gwen",Instructor in Biology,strandgu,strandgu@luther.edu,1177,Sampson Hoffland Lab 290A
+Book Shop,"Casterton, Deanna",Director of Book Shop,castde01,castde01@luther.edu,1038,Dahl Centennial Union 103C
+Book Shop,"Cline, Jordan","Marketing, Merchandise Buyer, and Lead",stevjo01,stevjo01@luther.edu,1448,Dahl Centennial Union 103
+Book Shop,"Cotant, Nate",Book Shop Clothing Buyer,cotana01,cotana01@luther.edu,1741,Dahl Centennial Union 103
+Campus Programming,"Bucksa, Alecia",Coordinator of Campus Events and Outreach,buckal02,buckal02@luther.edu,1538,Cfl 103
+Campus Programming,"Diaz, Arturo",Summer Conferences Assistant Monthly,diazar01,diazar01@luther.edu,1607,Brunsdale Lounge
+Campus Programming,"Laitinen, Annette",Campus Programming Office Coordinator,laitan01,laitan01@luther.edu,1291,Center for Faith and Life 101
+Campus Programming,"Phillips, Bradley",Assistant Director,phillibr,phillibr@luther.edu,1293,Center for Faith & Life Tkt O
+Campus Programming,"Potvin, Susan",Director of Programming and Outreach,susan.potvin,susan.potvin@luther.edu,1267,Center for Faith and Life 102
+Campus Programming,"Ptacek, Adam",Campus Programming Technician,ptacad01,ptacad01@luther.edu,1537,Center for Faith and Life 202
+Campus Programming,"Rocker, Ian",Assistant Director of Music Outreach,rockia01,rockia01@luther.edu,1389,Main 118
+Campus Programming,"Starck, Madeline",Music Tour Coordinator,starma02,starma02@luther.edu,1378,
+Campus Programming,"Thompson, Kendall","Head Technician, Campus Programming",thompske,thompske@luther.edu,1537,Center for Faith and Life 202
+Campus Safety,"Haugen, Mary Ann",Information Services Temp,haugenma,haugenma@luther.edu,,
+Campus Safety,"Martinek, Lori",Campus Responder,martlo03,martlo03@luther.edu,2136,Dahl Centennial Union 129
+Campus Safety,"Matter, Lance",Campus Responder,mattla01,mattla01@luther.edu,1468,Dahl Centennial Union 129
+Campus Safety,"Murphy, Gabrielle",Campus Responder,murpga02,murpga02@luther.edu,2102,Dahl Centennial Union 129
+Campus Safety,"Palmer, Bob",Director of Campus Safety and Security,bob.palmer,bob.palmer@luther.edu,2103,Dahl Centennial Union 126
+Campus Safety,"Raymond, Joseph",Campus Responder,raymjo01,raymjo01@luther.edu,1468,Dahl Centennial Union 129
+Campus Safety,"Stegen, Connor",Campus Responder,stegco01,stegco01@luther.edu,1467,Dahl Centennial Union 129
+Campus Safety,"Stoen, Erik","Temporary Security Officer, Campus Safety and Security",stoeer01,stoeer01@luther.edu,1476,
+Campus Safety,"Torgerud, Andrew",Campus Responder - Investigations and Digital Information,torgan03,torgan03@luther.edu,1468,Dahl Centennial Union 129
+Career Center,"Allen-Brickley, Katrina",Career Coach and Employer Engagement Manager,katrinab,katrinab@luther.edu,1470,Dahl Centennial Union 205
+Career Center,"Crose, Sarah",Director of the Career Center,sarah.crose,sarah.crose@luther.edu,1477,Dahl Centennial Union 205K
+Career Center,"Grady, Sara",Career Coach and Internship Manager,sgrady,sgrady@luther.edu,1472,Dahl Centennial Union 205B
+Career Center,"Hemenway, Paul",Career Coach and Curriculum Intergration,paulh,paulh@luther.edu,1755,Dahl Centennial Union 261D
+Center for Academic Enrichment,"Bohr, Sharlene",Accessibility Services Coordinator,bohrsh01,bohrsh01@luther.edu,1484,Preus Library 108B
+Center for Academic Enrichment,"Cote, Heather",Director of Advising,cotehe01,cotehe01@luther.edu,1121,Main 126
+Center for Academic Enrichment,"Elliott, Kate",Dean of Student Success,ellika03,ellika03@luther.edu,2074,Dahl Centennial Union 266A
+Center for Academic Enrichment,"Lenehan, Adam",Assistant Director of Center for Academic Enrichment,lenead01,lenead01@luther.edu,1688,Preus Library 108D
+Center for Academic Enrichment,"Smith, Ann",Assistant Dean and Director of Disability Services,smitan05,smitan05@luther.edu,1151,Preus Library 108C
+Center for Ethics and Public Engagement,"Hageman, Andy",Director of the Center for Ethics and Public Engagement,hagean03,hagean03@luther.edu,1071,Main 606
+Center for Global Learning,"Christman, Victoria",Director of the Center for Global Learning,victoria.christman,victoria.christman@luther.edu,1048,Larsen Hall 128
+Center for Global Learning,"Cruz, Alejandra",Assistant Director of the Center for Global Learning,cruzal01,cruzal01@luther.edu,1320,Larsen 126
+Center for Global Learning,"Meyer, Chelle",Assistant Director of the Center for Global Learning,meyerche,meyerche@luther.edu,1055,Larsen Hall 131
+Center for Global Learning,"Selcuk, Orcun",Director of International Studies,selcor01,selcor01@luther.edu,1250,Koren 304
+Center for Global Learning,"Shockey Trytten Simiele, Julie",Off-Campus Programs Advisor,julie,julie@luther.edu,1101,Larsen Hall 127
+Center for Global Learning,"Streese, Germano",Co-Director of Nottingham Program,strege01,strege01@luther.edu,2223,Preus Library 217
+Center for Intercultural Engagement and Support,"Boike, Michelle",Assistant Dean and Dir of Center for Engagement & Support,boikmi01,boikmi01@luther.edu,1486,Dahl Centennial Union 113D
+Center for Intercultural Engagement and Support,"Clay, Robert",Chief Equity & Inclusion Off and Asst Pres for Comm Engageme,clay,clay@luther.edu,1834,Dahl Centennial Union 234C
+Center for Intercultural Engagement and Support,"Coral Poot, Roberto",CIES Office Manager,coraro01,coraro01@luther.edu,1431,Dahl Centennial Union 113A
+Center for Learning & Teaching,"Harber, Richard",Instructional Designer,rickharber,rickharber@luther.edu,2078,
+Center for Sustainable Communities,"Holmstrom, Kara",Sustainability Coordinator,holmka03,holmka03@luther.edu,1722,Valders 372F
+Center for Sustainable Communities,"Jensen, Jon",Director of Center for Sustainable Communities,jon.jensen,jon.jensen@luther.edu,1696,Valders 372D
+Chemistry,"Baldwin, Jenn",Assistant Professor of Chemistry,jen.baldwin,jen.baldwin@luther.edu,1625,Sampson Hoffland Lab 390C
+Chemistry,"Barloon, Tereza",Science Lab and Chemical Technician,barlte01,barlte01@luther.edu,1124,Sampson Hoffland Lab 354
+Chemistry,"Chamberlain, Brad",Professor of Chemistry,brad.chamberlain,brad.chamberlain@luther.edu,1001,Dahl Centennial Union 236
+Chemistry,"Graves, Alex",Visiting Assistant Professor of Chemistry,graval01,graval01@luther.edu,1615,
+Chemistry,"Jefferson, John",Professor of Chemistry,jeffersj,jeffersj@luther.edu,1119,Sampson Hoffland Lab 390H
+Chemistry,"Meeker-Gast, LuAnn",Science Lab and Chemical Technician,meekerlu,meekerlu@luther.edu,1124,
+Chemistry,"Michels, Olga",Professor of Chemistry,olga.michels,olga.michels@luther.edu,1684,Sampson Hoffland Lab 390E
+Chemistry,"Wilker, Molly",Associate Professor of Chemistry,molly.wilker,molly.wilker@luther.edu,1123,Sampson Hoffland Lab 390D
+College Ministries,"Bills, Melissa",Director of College Ministries and College Pastor,pastormelissa,pastormelissa@luther.edu,1042,Center for Faith and Life 108
+College Ministries,"Bjerke, Kristin",Program Coordinator,bjerkr01,bjerkr01@luther.edu,1040,
+Communication Studies,"Debeck, Dennis",Instructor in Communication Studies,debede01,debede01@luther.edu,1334,
+Communication Studies,"Johnson, Thomas C.",Professor of Communication Studies,thomascjohnson,thomascjohnson@luther.edu,1091,Campus House 105
+Communication Studies,"Sweet, Derek",Communication Studies Department Head,sweede01,sweede01@luther.edu,1566,Campus House 103
+Communication Studies,"Sweet, Derek",Professor of Communication Studies,sweede01,sweede01@luther.edu,1566,Campus House 103
+Computer Science,"Aburass, Sanad",Assistant Professor of Computer Science,saburass,saburass@luther.edu,1717,Olin 322
+Computer Science,"Do, Thuy",Assistant Professor of Computer Science,doth02,doth02@luther.edu,1172,Olin 318
+Computer Science,"Ho, Kar Ee",Assistant Professor of Computer Science,hoka01,hoka01@luther.edu,1137,Olin 321
+Computer Science,"Yasinovskyy, Roman",Associate Professor of Computer Science,roman,roman@luther.edu,1171,Olin 319
+Document Center,"Barness, Vikki",Ricoh - Document center,barnesvi,barnesvi@luther.edu,1631,"Main 16, Document Center"
+Document Center,"Eggers, Haley",Ricoh - Document center,eggeha01,eggeha01@luther.edu,1447,"Main 16, Document Center"
+Document Center,"Fosaaen, Jane",Ricoh - Document center,fosaja01,fosaja01@luther.edu,1631,"Main 16, Document Center"
+Document Center,"Naatz, Jeff",Ricoh - Document center,naatje01,naatje01@luther.edu,1631,"Main 16, Document Center"
+Document Center,"Vanda, Eugene",Ricoh - Document center,vandeu01,vandeu01@luther.edu,1631,"Main 16, Document Center"
+"Economics, Accounting, & Management","Cord, Brittany",Associate Professor of Accounting and Management,cordbr01,cordbr01@luther.edu,1035,Olin 346
+"Economics, Accounting, & Management","Flittie, Mike",Visiting Assistant Professor of Economics,flitmi01,flitmi01@luther.edu,360-714-9585,
+"Economics, Accounting, & Management","Holland, Steve",Professor of Economics,steve.holland,steve.holland@luther.edu,1130,Olin 334
+"Economics, Accounting, & Management","Larson, Rob K.",Professor of Management,rob.larson,rob.larson@luther.edu,1568,Olin 347
+"Economics, Accounting, & Management","Michels, Jacob",Visiting Assistant Professor of Economics,michja02,michja02@luther.edu,1574,
+"Economics, Accounting, & Management","Patton, Gregory K.",Associate Professor of Management,pattgr01,pattgr01@luther.edu,1295,Olin 341
+"Economics, Accounting, & Management","Putra, Angga",Assistant Professor of Management,rangan02,rangan02@luther.edu,1816,
+"Economics, Accounting, & Management","Smith, Dave",Assistant Professor of Accounting & Management,smitda01,smitda01@luther.edu,1297,Olin 345
+"Economics, Accounting, & Management","Torkelson, Ryan",Associate Professor of Accounting,ryan.torkelson,ryan.torkelson@luther.edu,1187,Olin 342
+"Economics, Accounting, & Management","White, Alexandra",Associate Professor of Management,whital04,whital04@luther.edu,1812,Olin 344
+"Economics, Accounting, & Management","White, Alexandra",Econ/Bus.-Dept. Head,whital04,whital04@luther.edu,1812,Olin 344
+"Economics, Accounting, & Management","Yu, Hongxiao",Assistant Professor of Management,yuho02,yuho02@luther.edu,1706,Olin 332
+Education,"Gunderson, Renee",Education Academic Administrative Assistant,gunderre,gunderre@luther.edu,1140,Koren 101
+Education,"Haugerud, Martha",Assistant Professor of Education,haugma05,haugma05@luther.edu,1547,Koren 102
+Education,"Johnson, Elliott",Associate Professor of Education,johnel12,johnel12@luther.edu,1450,Koren 102
+Education,"Martin, Claire",Instructor in Education,martincl,martincl@luther.edu,1301,Koren 103
+Education,"Newhouse, Rebecca",Assistant Professor of Education,newhre01,newhre01@luther.edu,1543,Koren 108
+Education,"Olufsen, Jennifer",Field Placement and Teacher Certification Officer,olufseje,olufseje@luther.edu,1093,Koren 122
+Education,"Wilson, Jill",Associate Prof in Education and Coordinator for Music Educat,wilsji01,wilsji01@luther.edu,2148,Jenson-Noble 200B
+English,"Drews, Marie",Associate Professor of English,drewsmar,drewsmar@luther.edu,1181,Main 505
+English,"Garcia, Mike",Associate Professor of English,mikegarcia,mikegarcia@luther.edu,2207,Main 503
+English,"Hageman, Andy",Professor of English,hagean03,hagean03@luther.edu,1071,Main 606
+English,"Klammer, Martin",Professor of English,klammerm,klammerm@luther.edu,2112,Main 602
+English,"Row-Heyveld, Lindsey",Associate Professor of English,lrh,lrh@luther.edu,1596,Main 504
+English,"Vrtis, Christina",Chips Student News Publication Advisor,vrtich01,vrtich01@luther.edu,1587,Valders 240
+English,"Weldon, Amy",Professor of English,amy.weldon,amy.weldon@luther.edu,2224,Main 603A
+English,"Whitsitt, Novian",Professor of Africana Studies and English,novianwhitsitt,novianwhitsitt@luther.edu,2142,Main 603
+English,"Wisdom-Dawson, Evan",Visiting Assistant Professor of English,wisdev01,wisdev01@luther.edu,1683,
+Environmental Studies,"Brummel, Rachel",Associate Professor of Environmental Studies,brumra02,brumra02@luther.edu,1778,Valders 372E
+Environmental Studies,"Brummel, Rachel",Director of Environmental Studies,brumra02,brumra02@luther.edu,1778,Valders 372E
+Environmental Studies,"Meade, Birgitta",Adjunct Faculty in Environmental Studies,meadbi01,meadbi01@luther.edu,563-735-5411,Valders 372J
+Environmental Studies,"Peterson, Laura",Professor of Environmental Studies,laura.peterson,laura.peterson@luther.edu,1781,Valders 372H
+Facilities Services,"Blake, Brandon",Temp Maintenance Mechanic/Plumber,blakbr01,blakbr01@luther.edu,1370,
+Facilities Services,"Blue, Cindy",Facilities Manager,kostmaci,kostmaci@luther.edu,1668,Facilities Services
+Facilities Services,"Brecht, Michael",Grounds Maintenance,brecmi01,brecmi01@luther.edu,1374,Facilities Services
+Facilities Services,"Brecht, Michael",Grounds-Temp,brecmi01,brecmi01@luther.edu,1374,Facilities Services
+Facilities Services,"Carolan, Dean",Grounds-Temp,carolade,carolade@luther.edu,2103,
+Facilities Services,"Carolan, Jeremy",Grounds-Temp,caroje01,caroje01@luther.edu,,
+Facilities Services,"Frana, Paul",Grounds Crew Supervisor,franapau,franapau@luther.edu,1374,Facilities Services
+Facilities Services,"Halse, Perry",Grounds-Temp,halseper,halseper@luther.edu,1374,
+Facilities Services,"Lentz, Paul",Associate Director of Facilities,lentpa01,lentpa01@luther.edu,1010,Facilities Services
+Facilities Services,"Miller, John",Grounds Maintenance,milljo10,milljo10@luther.edu,,
+Facilities Services,"Ode, Candy",Facilities Manager,odecandy,odecandy@luther.edu,1136,Facilities Services
+Facilities Services,"Phillips, Sharon",Grounds Maintenance 2,philsh01,philsh01@luther.edu,1374,Facilities Services
+Facilities Services,"Sabelka, Mike",Grounds Technician,sabebr01,sabebr01@luther.edu,1374,Facilities Services
+Facilities Services,"Sievert, Perry",Grounds-Temp,sievpe01,sievpe01@luther.edu,,
+Facilities Services,"Uthoff, Jay",Director of Facilities Services,uthoffja,uthoffja@luther.edu,1012,Facilities Services
+Facilities Services,"Uthoff, Kathy",Technical Writer,uthoffka,uthoffka@luther.edu,1370,Heating Plant
+Facilities Services - Custodial,"Ameling, Roger",Lead Custodial Staff,amelro01,amelro01@luther.edu,1236,Library
+Facilities Services - Custodial,"Blue, Teela",Lead Custodial Staff,bluete01,bluete01@luther.edu,2239,Ylivisaker Custodial Office
+Facilities Services - Custodial,"Borsheim, Rory",Lead Custodial Staff,borsro01,borsro01@luther.edu,2237,Brandt Hall
+Facilities Services - Custodial,"Campos Arzate, Jessica",Custodial Staff,campje01,campje01@luther.edu,1169,Dahl Centennial Union 141
+Facilities Services - Custodial,"Eisberner, Michael",Lead Custodial Staff,eisbmi01,eisbmi01@luther.edu,1238,Main Building Custodian
+Facilities Services - Custodial,"Fornasiero, Sage",Custodial Staff,fornsa01,fornsa01@luther.edu,2232,Farwell
+Facilities Services - Custodial,"Frana, Jill",Lead Custodial Staff,franji01,franji01@luther.edu,1128,Center for Faith and Life
+Facilities Services - Custodial,"Hageman, Julia",Lead Custodial Staff,hagemaju,hagemaju@luther.edu,1169,Dahl Centennial Union 141
+Facilities Services - Custodial,"Johnson, Jeffery",Lead Custodial Staff,johnje19,johnje19@luther.edu,2236,Larsen Hall
+Facilities Services - Custodial,"Johnson, Michael",Custodial Lead,johnmi03,johnmi03@luther.edu,2231,Regents Center Custodial
+Facilities Services - Custodial,"Kulish, Tena",Lead Custodial Staff,kulite01,kulite01@luther.edu,1381,Dieseth
+Facilities Services - Custodial,"Landsom, Peggy",Lead Custodial Staff,landpe01,landpe01@luther.edu,1278,Facilities Services
+Facilities Services - Custodial,"Linderbaum, LuAnn",Custodial Staff,lindlu02,lindlu02@luther.edu,,Gerdin Field House
+Facilities Services - Custodial,"Lutkenhaus, Brian",Lead Custodial Staff,lutkbr01,lutkbr01@luther.edu,1161,Jenson 196
+Facilities Services - Custodial,"Malila, Melanie",Custodial Lead,malime01,malime01@luther.edu,1718,Sampson Hoffland
+Facilities Services - Custodial,"Martin, Brian",Lead Custodial Staff,martbr05,martbr05@luther.edu,2238,Olson Hall
+Facilities Services - Custodial,"Martin, Nathan",Custodial Staff,martna03,martna03@luther.edu,2218,
+Facilities Services - Custodial,"Nelson, Cathy",Lead Custodial Staff,nelsca06,nelsca06@luther.edu,1718,Olin
+Facilities Services - Custodial,"Piazza, Tom",Lead Custodial Staff,piazth01,piazth01@luther.edu,2423,Center for the Arts 134B
+Facilities Services - Custodial,"Pitz, Ann",Lead Custodial Staff,pitzan01,pitzan01@luther.edu,1316,Valders 246
+Facilities Services - Custodial,"Praska, Angie",Lead Custodial Staff,prasan01,prasan01@luther.edu,2235,Miller Hall
+Facilities Services - Custodial,"Prochaska, Zachery",Custodial Staff,procza01,procza01@luther.edu,1169,Dahl Centennial Union 141
+Facilities Services - Custodial,"Rahlf, Deb",Lead Custodial Staff,rahlde01,rahlde01@luther.edu,,Farwell 1
+Facilities Services - Custodial,"Sabelka, Mike",Custodial Staff,sabebr01,sabebr01@luther.edu,1374,Facilities Services
+Facilities Services - Custodial,"Sacquitne, Kelly",Custodial Staff,dotzke02,dotzke02@luther.edu,1169,Dahl Centennial Union 141
+Facilities Services - Custodial,"Sherman, Mark",Custodial Staff,sherma05,sherma05@luther.edu,1146,Facilities Services
+Facilities Services - Custodial,"Wenthold, Alan",Custodial Support Coordinator,wental01,wental01@luther.edu,1145,Facilities Services
+Facilities Services - Custodial,"Wenthold, Dustin",Lead Custodial Staff,wentdu01,wentdu01@luther.edu,2237,
+Facilities Services - Custodial,"Wilkins, Robin",Custodial Temp,wilkro02,wilkro02@luther.edu,,
+Facilities Services - Trade Services,"Fullhart, Dan",Preventive Maintenance Mechanic,fullda01,fullda01@luther.edu,1370,Heating Plant
+Facilities Services - Trade Services,"Gerber, David",Boiler Operator and Maintenance Technician,gerbda02,gerbda02@luther.edu,1370,
+Facilities Services - Trade Services,"Holthaus, Scott",Plumber and Maintenance Technician,holtsc01,holtsc01@luther.edu,1370,Heating Plant
+Facilities Services - Trade Services,"Nordheim, Aaron",Heating Plant Coordinator,nordaa01,nordaa01@luther.edu,1370,Heating Plant
+Facilities Services - Trade Services,"Rocksvold, Lucas",Utility/Carpenter,rocklu01,rocklu01@luther.edu,1810,
+Facilities Services - Trade Services,"Smith, Jeremy",Painter & Property Management Coordinator,smitje10,smitje10@luther.edu,1146,Facilities Services
+Facilities Services - Trade Services,"Teslow, Giles",Carpenter,teslowgi,teslowgi@luther.edu,1810,Carpentry Shop
+Facilities Services - Trade Services,"Teslow, Jergen",Locksmith,teslje01,teslje01@luther.edu,1333,Facilities Services
+Facilities Services - Trade Services,"Uthoff, Matthew",Electrician,uthoma01,uthoma01@luther.edu,1376,Electrical Shop
+Facilities Services - Trade Services,"Werges, Kevin",Boiler Operator and Maintenance Technician,wergke01,wergke01@luther.edu,1370,Heating Plant
+Financial Aid,"Bjork, Annette",Financial Aid Counselor,bjoran02,bjoran02@luther.edu,1019,Main 27
+Financial Aid,"Lockard, Tom",Financial Aid Counselor,lockth01,lockth01@luther.edu,1503,Main 27
+Financial Aid,"Moser, Rachel",Director of Financial Aid,mosera01,mosera01@luther.edu,1368,Main 27
+Financial Aid,"Rolfs, Libby",Financial Aid Counselor,rolfel02,rolfel02@luther.edu,1501,Main Building 27
+Financial Aid,"Skoda, Tammi","Administrative Assistant, Financial Aid",skodta01,skodta01@luther.edu,1504,Main 27
+Financial Aid,"Solberg, Scott",Assistant Director of Financial Aid,solbsc01,solbsc01@luther.edu,1439,Main 27A
+Financial Services,"Campbell, Tallulah",Lead Student Account Assistant,campta01,campta01@luther.edu,1011,Main 120
+Financial Services,"Hadacek, Lisa","Accounting Clerk-Cash Transactions, Office for Financial Ser",lisa.hadacek,lisa.hadacek@luther.edu,2104,Main 118
+Financial Services,"Hageman, Kathryn","Manager of Student Accounts, Office for Financial Services",hageka02,hageka02@luther.edu,1528,Main 121
+Financial Services,"Kuennen, Amber",Controller,amber.kuennen,amber.kuennen@luther.edu,1526,Main 118
+Financial Services,"Lensing, Peggy",Financial Services Temp,lensinpe,lensinpe@luther.edu,,
+Financial Services,"Lentz, Kimberly","Assistant Controller, Financial Services",lentki01,lentki01@luther.edu,1697,Main 118
+Financial Services,"Nicholls, Katrina",Staff Accountant,katrina.nicholls,katrina.nicholls@luther.edu,1533,Main 118
+Financial Services,"Wagner, Amy",Project Specialist,wagnam01,wagnam01@luther.edu,1549,Main 120
+Financial Services,"Willey, Garrett","Payroll Specialist, Office for Financial Services",willga02,willga02@luther.edu,1548,Main 118
+Health and Exercise Science,"Agena, Kris",Assistant Professor of Health and Exercise Science,agenkr01,agenkr01@luther.edu,1658,Regents Center 105B
+Health and Exercise Science,"Boeke, Jeff",Adjunct Faculty in Health and Exercise Science,boekje01,boekje01@luther.edu,1820,Regents Center 15
+Health and Exercise Science,"Harvey, Maia",Cheer Coach,harvma02,harvma02@luther.edu,1023,
+Health and Exercise Science,"Solberg, Brian",Associate Professor of Health and Exercise Science,solberbr,solberbr@luther.edu,1246,Regents Center 105A
+History,"Caton, Brian",Associate Professor of History,catobr01,catobr01@luther.edu,2119,Koren 203
+History,"Christman, Robert",Professor of History,chriro05,chriro05@luther.edu,1451,Koren 207
+History,"Christman, Victoria",Professor of History,victoria.christman,victoria.christman@luther.edu,1048,Larsen Hall 128
+History,"Davis, Dan",Associate Professor of Classics,dan.davis,dan.davis@luther.edu,2551,Koren 208
+History,"Guerci, Mark",Assistant Professor of History,guerma01,guerma01@luther.edu,2981,Koren 209
+History,"Mtisi, Richard",Associate Professor of Africana Studies and History,mtisri01,mtisri01@luther.edu,1264,Koren 210
+History,"Peterson, Anna",Associate Professor of History,petean07,petean07@luther.edu,1155,Koren 202
+Human Resources,"Bills, Matthew",Director of Human Resources,bills,bills@luther.edu,1189,Main 29
+Human Resources,"Blake, Alison",Assistant Director of Human Resources,blakal02,blakal02@luther.edu,1739,Main 30
+Human Resources,"Matth, Kate",Human Resources Coordinator,mattka02,mattka02@luther.edu,1142,Main 25
+Human Resources,"Suarez, Michael",Human Resources Specialist,suarmi01,suarmi01@luther.edu,1415,Main 28
+Identity Studies,"Kunkel, Charlotte",Identity Studies Department Head,kunkelch,kunkelch@luther.edu,1624,Koren 322
+Information Technology Services (ITS),"Abbey, Evan",Executive Director of Its & Chief Information Officer,evan.abbey,evan.abbey@luther.edu,1408,Library
+Information Technology Services (ITS),"Cote, Dustin",Programmer Analyst & Database Administrator,cotedu01,cotedu01@luther.edu,1407,Main 12F
+Information Technology Services (ITS),"Ellingsen, Eric",Telecom and Program Support Coordinator,eric.ellingsen,eric.ellingsen@luther.edu,1406,Preus Library 221
+Information Technology Services (ITS),"Forsyth, Adam",Network and Systems Team Lead,adam.forsyth,adam.forsyth@luther.edu,1402,Main 15
+Information Technology Services (ITS),"Gertz, Faust",Programmer Analyst,faust,faust@luther.edu,1493,Main 12A
+Information Technology Services (ITS),"Goodge, Daniel",Senior Data Scientist,goodda03,goodda03@luther.edu,1405,
+Information Technology Services (ITS),"Hageman, Cyndi",Director of User Services,cyndi.hageman,cyndi.hageman@luther.edu,1420,Preus Library 207C
+Information Technology Services (ITS),"Hammen, Matthew",Sr. Information Security Analyst and Team Lead,matt.hammen,matt.hammen@luther.edu,2174,Main 11D
+Information Technology Services (ITS),"Hughes, Matt",Workstation Support Communications Administrator,hughesma,hughesma@luther.edu,1409,Main 11B
+Information Technology Services (ITS),"McCain, Keshawn",User Services Specialist,key,key@luther.edu,1833,Preus Library 100A
+Information Technology Services (ITS),"Mulert, Jesse",Technology Help Desk Lead,jessemulert,jessemulert@luther.edu,1345,Preus Library 224
+Information Technology Services (ITS),"Schwarz, Lane",Network and Systems Administrator,Lane.Schwarz,Lane.Schwarz@luther.edu,1642,Main 12G
+Information Technology Services (ITS),"Stuckman, Chris",Systems Administrator,chris.stuckman,chris.stuckman@luther.edu,1404,Main 11C
+Information Technology Services (ITS),"TerBeest, Aaron",Workstation Support Systems Admin and Info Sec Analyst,terbaa01,terbaa01@luther.edu,1403,Main 32
+Information Technology Services (ITS),"Vanney, Paul",Sr. Business Analyst & Team Lead,vannpa01,vannpa01@luther.edu,1307,Main 12E
+Information Technology Services (ITS),"Zidlicky, Erin",Instructional Technologist,zidler01,zidler01@luther.edu,1955,
+Institutional Research,"Bourquin, Kayla",Director of Institutional Research,bourka02,bourka02@luther.edu,1031,Dahl Centennial Union 234
+Library,"Atwell, Eddy",Public Services Coordinator,atwelled,atwelled@luther.edu,2077,Preus Library 205
+Library,"Beckendorf, Andi",Professor of Library and Adjunct Faculty in Music,beckendorf,beckendorf@luther.edu,1227,Jenson-Noble 193
+Library,"Bronshteyn, Kay",Library Director,bronka01,bronka01@luther.edu,1790,Preus Library 207A
+Library,"Donlan, Rene",Acquisitions/Cataloging Coordinator,donlanre,donlanre@luther.edu,1767,Preus Library 218-219
+Library,"Gjerde, Ryan",Digital Initiatives Librarian,gjerdery,gjerdery@luther.edu,1288,Preus Library 207E
+Library,"Jackson, Hayley",College Archivist Librarian,jackha01,jackha01@luther.edu,1725,Preus Library 310
+Library,"Mineart, Emily",Interlibrary Loan & Student Success Librarian,mineem01,mineem01@luther.edu,1726,Preus Library 218
+Library,"Streese, Germano",First Year Experience Librarian,strege01,strege01@luther.edu,2223,Preus Library 217
+Library,"Werner, John",Processing Archivist Librarian,wernjo02,wernjo02@luther.edu,1719,
+Luther Clinic (Health Services),"Bothun, Melissa",WinnMed staff,bothme01,bothme01@luther.edu,5400,"Luther Clinic, Larsen Hall"
+Luther Clinic (Health Services),"Kruse, Lynnette",WinnMed staff,krusly01,krusly01@luther.edu,5400,"Luther Clinic, Larsen Hall"
+Luther Clinic (Health Services),"Landers, Breanne",WinnMed staff,rosobr01,rosobr01@luther.edu,563-382-2911,"Luther Clinic, Larsen Hall"
+Luther Clinic (Health Services),"Ludeking, Carol",WinnMed staff,reecca01,reecca01@luther.edu,563-382-2911,"Luther Clinic, Larsen Hall"
+Luther Clinic (Health Services),"Svestka, Eric",WinnMed staff,sveser01,sveser01@luther.edu,563-382-2911,"Luther Clinic, Larsen Hall"
+Luther Clinic (Health Services),"Wymer, Sarah",WinnMed staff,wymesa01,wymesa01@luther.edu,1045,"Luther Clinic, Larsen Hall"
+Mail Center,"Berg, Erik",Ricoh - Mail center,berger02,berger02@luther.edu,1294,Dahl Centennial Union 144
+Mail Center,"Spiker, Lance",Ricoh - Mail center,spikla01,spikla01@luther.edu,1447,Dahl Centennial Union 144
+Marketing and Communications,"Barlament, Laura",Director of Marketing,laura.barlament,laura.barlament@luther.edu,1332,Dahl Centennial Union 263C
+Marketing and Communications,"Bartels, Michael",Creative Director,bartmi03,bartmi03@luther.edu,1352,Dahl Centennial Union 263B
+Marketing and Communications,"Brummel, Brian",Digital Media Producer,brumbr01,brumbr01@luther.edu,2068,Jenson-Noble 203
+Marketing and Communications,"Frentzel, Kate",Chief Editor,frenka01,frenka01@luther.edu,1483,Dahl Centennial Union 261R
+Marketing and Communications,"Jenkins-Vazquez, Armando",Assistant Director of Digital Content,jenkar01,jenkar01@luther.edu,1864,Dahl Centennial Union 213
+Marketing and Communications,"Kraft, Adam",Assistant Director of Marketing,krafad01,krafad01@luther.edu,1075,Dahl Centennial Union 263
+Marketing and Communications,"Perdrix-Thoma, Trudy",Crm Manager,perdtr01,perdtr01@luther.edu,1413,Dahl Centennial Union 263
+Marketing and Communications,"Raabe, Jay",Director of Digital Content,raabja01,raabja01@luther.edu,1563,Dahl Centennial Union 213
+Marketing and Communications,"Sink, Sara",Director of Marketing Operations,doersa02,doersa02@luther.edu,1902,Dahl Centennial Union 263
+Marketing and Communications,"Smith, Bill",Vice President for Communication,bill.smith,bill.smith@luther.edu,1108,Dahl Centennial Union 236
+Marketing and Communications,"Strom Hendrickson, Julie",Graphic Designer and Production Coordinator,stromjul,stromjul@luther.edu,1350,Dahl Centennial Union 263
+Marketing and Communications,"Volkmann, Michelle",Media Relations Specialist,volkmi01,volkmi01@luther.edu,1417,
+Mathematics,"Berger, Ruth",Professor of Mathematics,bergerr,bergerr@luther.edu,1174,Olin 317
+Mathematics,"Bernatz, Richard",Professor of Mathematics,bernatzr,bernatzr@luther.edu,1175,Main 123
+Mathematics,"Iversen, Philip",Associate Professor of Mathematics,philip.iversen,philip.iversen@luther.edu,1363,Olin 306
+Mathematics,"Iversen, Philip",Ford Scholar in Math,philip.iversen,philip.iversen@luther.edu,1363,Olin 306
+Mathematics,"Johnson, Mike",Associate Professor of Mathematics,mj,mj@luther.edu,1638,Olin 305
+Mathematics,"Mitchell, Dave",Assistant Professor of Mathematics,mitcheda,mitcheda@luther.edu,1713,Olin 323
+Mathematics,"Occhipinti, Tommy",Associate Professor of Mathematics,tocchi,tocchi@luther.edu,1170,Olin 304
+Mathematics,"Westlund, Eric",Professor of Mathematics,wester01,wester01@luther.edu,1711,Olin 307
+Modern Languages and Cultures,"Alonso Estenoz, Alfredo",Professor of Spanish,alfredo-alonso,alfredo-alonso@luther.edu,1183,Main 405
+Modern Languages and Cultures,"Feat, Anne-Marine",Associate Professor of French,featan01,featan01@luther.edu,1185,Main 604
+Modern Languages and Cultures,"Galstad, Evelyn",Instructor in Norwegian,eddy,eddy@luther.edu,1565,Main 115A
+Modern Languages and Cultures,"Gates Madsen, Nancy",Professor of Spanish,nancy.gatesmadsen,nancy.gatesmadsen@luther.edu,2982,Main 406
+Modern Languages and Cultures,"Johnson, Maren",Associate Professor of Nordic Studies,maren,maren@luther.edu,1570,Main 115B
+Modern Languages and Cultures,"Johnson, Maren",Director of Center for Torgerson Center for Nordic Studies,maren,maren@luther.edu,1570,Main 115B
+Modern Languages and Cultures,"Steding, Elizabeth",Professor of German/Dir of Student Honors and Fellowships,stedel01,stedel01@luther.edu,1703,Main 404
+Modern Languages and Cultures,"Steding, Soeren",Professor of German,soeren_steding,soeren_steding@luther.edu,1489,Main 403A
+Modern Languages and Cultures,"Thompson, David",Professor of Spanish,thomda01,thomda01@luther.edu,2146,Main 403
+Modern Languages and Cultures,"Yu, Hongmei",Associate Professor of Chinese,yuho01,yuho01@luther.edu,2178,Main 402
+Music,"Armstrong, Heather",Music-Dept. Head,armshe01,armshe01@luther.edu,1214,Jenson-Noble 169
+Music,"Armstrong, Heather",Professor of Music,armshe01,armshe01@luther.edu,1214,Jenson-Noble 169
+Music,"Balleza, Camille",Staff Collaborative Pianist,balleza,balleza@luther.edu,1399,
+Music,"Batoff, Melanie",Associate Professor of Music,batome01,batome01@luther.edu,1211,Jenson-Noble 211
+Music,"Clopton, Kacy",Assistant Professor of Music,clopka01,clopka01@luther.edu,1220,Jenson-Noble 161
+Music,"Cord, John",Associate Professor of Music,cordjo01,cordjo01@luther.edu,1201,Jenson-Noble 167
+Music,"Divekar, Anoushka",Assistant Professor of Music,divean01,divean01@luther.edu,1206,
+Music,"Friesen-Carper, Dennis",Interim Director of Orchestral Activities,friede02,friede02@luther.edu,,
+Music,"Frost, Ryan",Adjunct Faculty in Music,frosry01,frosry01@luther.edu,1003,Jenson-Noble 136
+Music,"Gover, Deborah",Associate Professor of Music,govede01,govede01@luther.edu,1795,Jenson-Noble 179
+Music,"Guzman, Tony",Professor of Music,guzmanto,guzmanto@luther.edu,1354,Jenson-Noble 163
+Music,"Hanson, Carla",Instructor in Music,hansca01,hansca01@luther.edu,1499,Jenson-Noble 178
+Music,"Hester, Carol",Professor of Music,hesterca,hesterca@luther.edu,1200,Jenson-Noble 170
+Music,"Huang, Du",Professor of Music,du.huang,du.huang@luther.edu,1056,Jenson-Noble 173
+Music,"Hu, Xiao",Professor of Music,huxi01,huxi01@luther.edu,1364,Jenson-Noble 172
+Music,"James, Michael",Adjunct Faculty in Music,jamemi01,jamemi01@luther.edu,1221,Jenson-Noble 185
+Music,"Joyce, Brooke",Music-Dept. Head,brooke.joyce,brooke.joyce@luther.edu,1386,Jenson-Noble 214
+Music,"Joyce, Brooke",Professor of Music and Composer in Residence,brooke.joyce,brooke.joyce@luther.edu,1386,Jenson-Noble 214
+Music,"Kominami, Miko",Instructor in Music,komimi01,komimi01@luther.edu,1387,Jenson-Noble 194
+Music,"Kreuscher, Carol",Adjunct Faculty in Music,kreuca01,kreuca01@luther.edu,1224,Jenson-Noble 190
+Music,"Kromholz, Joseph",Assistant Professor of Music,joseph.kromholz,joseph.kromholz@luther.edu,2209,Jenson-Noble 164
+Music,"Last, Andrew",Director of Choral Activities & Associate Professor of Music,lastan01,lastan01@luther.edu,1817,Jenson-Noble 158
+Music,"Lien, Sandra",Music Academic Administrative Assistant,sandra,sandra@luther.edu,1462,Jenson-Noble 200A
+Music,"Martin, Spencer",Professor of Music,spencer.martin,spencer.martin@luther.edu,2424,Jenson-Noble 160
+Music,"Meszler, Alexander",Assistant Professor of Music,alexander.meszler,alexander.meszler@luther.edu,1205,Jenson-Noble 212
+Music,"Nam, Amy",Adjunct Faculty in Music,namam01,namam01@luther.edu,2067,Jenson-Noble 176
+Music,"Near, Cory",Assistant Professor of Music and Director of Bands,nearco01,nearco01@luther.edu,1202,Jenson-Noble 168
+Music,"Paul, Jessica",Music Temp,pauljess,pauljess@luther.edu,,
+Music,"Plehal, Emma",Adjunct Faculty in Music,plehem01,plehem01@luther.edu,1126,Jenson-Noble 193
+Music,"Postudensek Hart, Lynne",Adjunct Faculty in Music,postly01,postly01@luther.edu,2140,Jenson-Noble 195
+Music,"Potvin, Mark",Associate Professor of Music,potvin,potvin@luther.edu,2219,Jenson-Noble 159
+Music,"Reed, Kathy",Instructor in Music,reedkath,reedkath@luther.edu,1315,Main 215A
+Music,"Rothrock, Lynne",Adjunct Faculty in Music,rothly01,rothly01@luther.edu,1953,Jenson-Noble 191
+Music,"Secor, Emily",Adjunct Faculty in Music,e.secor,e.secor@luther.edu,1215,
+Music,"Shaffer, Rebecca Boehm",Adjunct Faculty in Music,shafre01,shafre01@luther.edu,1006,Jenson-Noble 171
+Music,"Shaneyfelt, Nicholas",Associate Professor of Music,shaneyfelt,shaneyfelt@luther.edu,1147,Jenson-Noble 157
+Music,"Smith, Michael",Professor of Music,smitmi01,smitmi01@luther.edu,1179,Jenson-Noble 166
+Music,"Sopha, Ella",Keyboard Technician,sophel01,sophel01@luther.edu,1204,
+Music,"Starck, Madeline",Adjunct Faculty in Music,starma02,starma02@luther.edu,1378,
+Music,"Storlie, Rachel",Adjunct Faculty in Music,rachel.storlie,rachel.storlie@luther.edu,1203,Jenson-Noble 187
+Music,"Tam, Adrianna",Assistant Professor of Music,tamad01,tamad01@luther.edu,2208,Jenson-Noble 213
+Music,"Taylor, Graham",Adjunct Faculty in Music,taylgr02,taylgr02@luther.edu,1792,
+Music,"Tranchida, Stefanie",Adjunct Faculty in Music,transt01,transt01@luther.edu,1213,
+Music,"Webb, Jaime",Alumni Guest Lecturer in Music,webbja01,webbja01@luther.edu,1216,Jenson-Noble 186
+Music,"Westlund, Beth Ray",Professor of Music,raybet01,raybet01@luther.edu,2132,Jenson-Noble 181
+Music,"Whitfield, Andrew",Professor of Music,andrew.d.whitfield,andrew.d.whitfield@luther.edu,1764,Jenson-Noble 165
+Norse Culinary,"McCrea, Leah",Culinary Team Leadership,mccreale,mccreale@luther.edu,1396,Dahl Centennial Union 12
+Norse Culinary,"Narum, Diane",Culinary Team Leadership,narumdia,narumdia@luther.edu,1664,Dahl Centennial Union 3A
+Norse Culinary,"Snitker, Michael",Culinary Team Leadership,,,1337,Dahl Centennial Union 3
+Norse Culinary - Bakery,"Hoffland, Rachel",Culinary Team,,,2217,Dahl Centennial Union LL16
+Norse Culinary - Bakery,"Holthaus, Amanda",Culinary Team,,,2217,Dahl Centennial Union LL16
+Norse Culinary - Bakery,"Kluesner, Anastasia",Culinary Team,,,2217,Dahl Centennial Union LL16
+Norse Culinary - Bakery,"Lucas, Julie",Culinary Team,lucaju02,lucaju02@luther.edu,2217,Dahl Centennial Union Llc16
+Norse Culinary - Bakery,"Teslow, Brenda",Culinary Team,teslbr01,teslbr01@luther.edu,2217,Dahl Centennial Union LL16
+Norse Culinary - Marty's,"Brincks, Joyce",Culinary Team Leadership,brinckjo,brinckjo@luther.edu,2227,Dahl Centennial Union 3
+Norse Culinary - Nordic Brew,"Suvorov, Nikolay",Culinary Team Leadership,,,1461,Dahl Centennial Union 8
+Norse Culinary - Oneota Market,"Aske, Debbie",,askede01,askede01@luther.edu,1341,Dahl Centennial Union 109E
+Norse Culinary - Oneota Market,"Leistikow, Nathan",Culinary Team,,,2176,Dahl Centennial Union 109A
+Norse Culinary - Oneota Market,"Tlusty, Geri",Culinary Team,tlusge01,tlusge01@luther.edu,2176,Dahl Centennial Union 109A
+Norse Culinary - Resident Dining,"Aske, Jon",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Austin, Kayla",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Baker, Cathie",Culinary Team,,,1063,Dahl Cenntenial Union 18
+Norse Culinary - Resident Dining,"Bakken, Muriel",Culinary Team,bakkmu01,bakkmu01@luther.edu,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Burke, Elizabeth",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Christopher, Laurie",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Crawford, Lucy",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Dahl, Kylie",Culinary Team,skilky01,skilky01@luther.edu,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"De la Cruz Perez, Luis",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Deras, Jose",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Dietz, Abigail",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Eubanks, Caleb",Culinary Team,eubaca01,eubaca01@luther.edu,1182,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Fritz, Farrah",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Hackman, Eric",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Hermanson, Sue",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Hovden, Viset",Culinary Team,hovdvi01,hovdvi01@luther.edu,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Janechek, Denise",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Jevne, Mycole",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Kubesh, Kenneth",Culinary Team,kubeke01,kubeke01@luther.edu,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Lutes, Angelica",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Lutes, Seth",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Marlow, Janice",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Nguyen, Dang",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"O'Brien, Kimberly",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Pederson, Ryan",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Sanchez de Deras, Luisa",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Sangster, Damia",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Sazonova, Alla",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Sazonov, Valentyn",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Scardina, Justin",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Schewe, Kurt",Culinary Team,scheku02,scheku02@luther.edu,1063,Dahl Centnnial Union 18
+Norse Culinary - Resident Dining,"Spilde, Anthony",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Spilde, Daniel",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Supercynski, Nicholas",Culinary Team,supeni01,supeni01@luther.edu,1460,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Swehla, Paul",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Tieskoetter, Doug",Culinary Team,tiesdo01,tiesdo01@luther.edu,1370,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Wilkerson, Francesca",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Wisher, Matt",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Witt, Fawn",Culinary Team,,,1063,Dahl Centennial Union 18
+Norse Culinary - Resident Dining,"Zobeck, Jacob",Culinary Team,,,,Dahl Centennial Union 18
+Nursing,"Androus, Cassandra",Clinical Instructor in Nursing,andrca01,andrca01@luther.edu,1057,Valders 243J
+Nursing,"Bouska, Laurie",Associate Professor of Nursing,laurie.bouska,laurie.bouska@luther.edu,1453,Valders 243E
+Nursing,"Bridges, Kim","Administrative Assistant, Nursing",bridki01,bridki01@luther.edu,1057,Valders 243
+Nursing,"Carlson, Corine",Adjunct Faculty in Nursing,carlsoco,carlsoco@luther.edu,507-282-7396,Rochester Campus
+Nursing,"Edrington, Janna",Assistant Professor of Nursing,edrija01,edrija01@luther.edu,1456,Valders 243L
+Nursing,"Harreld, Katie",Clinical Instructor in Nursing,harrka06,harrka06@luther.edu,507-288-6872,Rochester Campus
+Nursing,"Howard, Nicole",Clinical Instructor in Nursing,howani01,howani01@luther.edu,507-288-6872,Rochester Campus
+Nursing,"Hugstad, Hannah",Clinical Instructor in Nursing (mayo Clinic),,,,
+Nursing,"Johnson, Kelsea",Clinical Instructor in Nursing (mayo Clinic),johnke16,johnke16@luther.edu,507-288-6872,
+Nursing,"Kuennen Dlhy, Deanna",Nursing Lab and Simulation Dir/Staff Instr in Nursing,dlhyde01,dlhyde01@luther.edu,1237,Valders 247D
+Nursing,"Kueny, Angela",Associate Professor of Nursing,angela.kueny,angela.kueny@luther.edu,1165,Valders 243G
+Nursing,"McGohan, La Donna",Associate Professor of Nursing,mcgola01,mcgola01@luther.edu,1478,Valders 243D
+Nursing,"Miller, Lisa",Clinical Instructor in Nursing (mayo Clinic),millli03,millli03@luther.edu,507-288-6872,
+Nursing,"Mueller, Denika",Clinical Instructor in Nursing (mayo Clinic),,,,
+Nursing,"Nelson, Jayme",Associate Professor of Nursing,nelsjaym,nelsjaym@luther.edu,1454,Valders 243F
+Nursing,"Nketiah, Salomey",Clinical Instructor in Nursing (mayo Clinic),,,,
+Nursing,"St. Louis, Kerith","Administrative Assistant, Nursing-Rochester",stloke01,stloke01@luther.edu,507-288-6872,Rochester Campus
+Nursing,"Tanberg, Kari",Clinical Instructor in Nursing (mayo Clinic),,,,
+Nursing,"Thalberg, Ashley",Clinical Instructor in Nursing (mayo Clinic),thalas01,thalas01@luther.edu,507-288-6872,
+Nursing,"Wenz, Addie",Clinical Instructor in Nursing,randad01,randad01@luther.edu,,
+Nursing,"Wenz, Addie",Clinical Instructor in Nursing (mayo Clinic),randad01,randad01@luther.edu,,
+Nursing,"Williams, Isabel",Assistant Professor of Nursing,willis01,willis01@luther.edu,507-288-6872,
+Nursing,"Zutz, Bri",Assistant Professor of Nursing,b.zutz,b.zutz@luther.edu,1457,Rochester Campus
+Paideia,"Caton, Brian",Paideia Director,catobr01,catobr01@luther.edu,2119,Koren 203
+Paideia,"Foley, Joshua",Visiting Assistant Professor of Paideia,folejo01,folejo01@luther.edu,2233,
+Paideia,"Garcia, Mike",Writing Director,mikegarcia,mikegarcia@luther.edu,2207,Main 503
+Paideia,"Hurley, Scott",Associate Prof in Paideia Program & Identity Studies Dept,hurlsc01,hurlsc01@luther.edu,1788,Ockham House 104
+Paideia,"Johnson, Bonnie",Paideia Temp,johnbo02,johnbo02@luther.edu,1153,Main 215
+Paideia,"Klammer, Martin",Editor of Agora,klammerm,klammerm@luther.edu,2112,Main 602
+Paideia,"Nicholls, Rebecca",Academic Administrative Assistant,nichre01,nichre01@luther.edu,1153,Main 215
+Paideia,"Struve, Jonathon",Assistant Professor in Paideia and Music,struvejo,struvejo@luther.edu,2067,Jenson-Noble 194
+Paideia,"Vrtis, Christina",Assistant Director of CELT and Instructor in Paideia,vrtich01,vrtich01@luther.edu,1587,Valders 240
+Philosophy,"Jensen, Jon",Professor of Philosophy and Environmental Studies,jon.jensen,jon.jensen@luther.edu,1696,Valders 372D
+Philosophy,"Moore, Holly",Professor of Philosophy and Identity Studies,hollymoore,hollymoore@luther.edu,1222,Valders 372G
+Philosophy,"Tillman, Jeremiah",Visiting Assistant Professor of Philosophy,tillje01,tillje01@luther.edu,1230,Valders 372C
+Physics,"Pedlar, Todd",Professor of Physics,todd.pedlar,todd.pedlar@luther.edu,1628,Valders 272D
+Physics,"Perez, James",Associate Professor of Physics,perezjam,perezjam@luther.edu,1629,Valders 272F
+Physics,"Wilkerson, Jeff",Professor of Physics,wilkerje,wilkerje@luther.edu,1005,Dahl Centennial Union 262C
+Physics,"Winter, Jesse",Science Technical Support Staff,wintje02,wintje02@luther.edu,1559,Sampson Hoffland 290D
+Political Science,"Foster, Carly",Professor of Political Science,carly,carly@luther.edu,1874,Koren 303
+Political Science,"Rovelo, Aime",Assistant Professor of Political Science,aimerovelo,aimerovelo@luther.edu,1251,Koren 302
+Political Science,"Selcuk, Orcun",Associate Professor of Political Science,selcor01,selcor01@luther.edu,1250,Koren 304
+President's Office,"Chamberlain, Brad",President,brad.chamberlain,brad.chamberlain@luther.edu,1001,Dahl Centennial Union 236
+President's Office,"Quass, Tara",Executive Assistant to the President,quasta01,quasta01@luther.edu,1527,Dahl Centennial Union 236
+Provost's Office,"Bacon, Pam",Provost,pam.bacon,pam.bacon@luther.edu,1005,Dahl Centennial Union 262D
+Provost's Office,"Cord, Brittany",Director of Experiential Learning,cordbr01,cordbr01@luther.edu,1035,Olin 346
+Provost's Office,"Gossman, Diane",Office and Technology Coordinator,diane.gossman,diane.gossman@luther.edu,1005,
+Provost's Office,"Orvis, Arleen",Assistant Provost of Academic Operations,orvisarl,orvisarl@luther.edu,1530,Dahl Centennial Union 262C
+Provost's Office,"Rhodes, Britt",Director of Community Based Learning,britt.rhodes,britt.rhodes@luther.edu,1623,Koren 318
+Provost's Office,"Wilker, Molly",Director of Undergraduate Research,molly.wilker,molly.wilker@luther.edu,1123,Sampson Hoffland Lab 390D
+Provost's Office,"Wilkerson, Jeff",Associate Provost and Dean for Academic Affairs,wilkerje,wilkerje@luther.edu,1005,Dahl Centennial Union 262C
+Psychology,"Breitenstein, Joe",Professor of Psychology,breitejo,breitejo@luther.edu,1490,Valders 340D
+Psychology,"Gould, Kristy",Professor of Psychology,goulkr01,goulkr01@luther.edu,1685,Valders 344U-1
+Psychology,"Njus, David",Professor of Psychology,njusdavi,njusdavi@luther.edu,1633,Valders 340G
+Psychology,"Sprung, Justin",Associate Professor of Psychology,spruju01,spruju01@luther.edu,1255,Valders 344C
+Psychology,"Toussaint, Loren",Professor of Psychology,touslo01,touslo01@luther.edu,1647,Valders 340F
+Psychology,"Travers, Stephanie",Associate Professor of Psychology,travst01,travst01@luther.edu,1254,Valders 344U-2
+Registrar,"Bruck, Maggie",Transfer Credit and Advising Coordinator,brucma01,brucma01@luther.edu,,Main Building Main 123
+Registrar,"Goodno, Kari",Administrative Assistant - Systems & Records,goodnoka,goodnoka@luther.edu,1232,Main 123
+Registrar,"Thompson, Nathan",Associate Registrar,thomna02,thomna02@luther.edu,1421,Main 12D
+Registrar,"Winings, RyAnn",Registrar,ryann.winings,ryann.winings@luther.edu,1168,Main 123
+Religion,"Deifelt, Wanda",Professor of Religion,deifwa01,deifwa01@luther.edu,2147,Main 203A
+Religion,"Kopf, Gereon",Professor of Religion,kopfg,kopfg@luther.edu,1497,Ockham House 15
+Religion,"Nave, Guy",Professor of Religion,guynave,guynave@luther.edu,2143,Main 202
+Religion,"Shedinger, Robert",Professor of Religion,shedinro,shedinro@luther.edu,1276,Main 301
+Religion,"Swanson, Kristin",Professor of Religion,swansokr,swansokr@luther.edu,1346,Main 303
+Religion,"Swanson, Kristin",Religion Department Head,swansokr,swansokr@luther.edu,1346,Main 303
+Residence Life,"Benzing, Katelyn",Wellness Hall Director - Ylvisaker,benzka01,benzka01@luther.edu,1305,
+Residence Life,"Franzen, Kris",Director of Residence Life,frankr03,frankr03@luther.edu,1330,Dahl Centennial Union 124B
+Residence Life,"Herried, Noah",Towers Area Coordinator,herrno01,herrno01@luther.edu,1590,
+Residence Life,"Jaeger, Drew",Brandt Hall Director,jaegdr01,jaegdr01@luther.edu,2145,Brandt 222
+Residence Life,"Nalean-Carlson, Stacey",Assistant Director of Residence Life,nalest01,nalest01@luther.edu,1331,Dahl Centennial Union 124A
+Science,"Einck, Michelle",Science and Sustainable Communities Assistant,einckmic,einckmic@luther.edu,1117,Sampson Hoffland Lab 231
+"Sociology, Anthropology, and Social Work","Betts, Colin",Professor of Anthropology,bettscol,bettscol@luther.edu,1284,Koren 316
+"Sociology, Anthropology, and Social Work","Carrasco, Anita",Professor of Anthropology,carran02,carran02@luther.edu,1158,Koren 308
+"Sociology, Anthropology, and Social Work","Crider, Destiny",Anthro Lab and Collections Mngr/Staff Instr in Museum Stdies,cridde01,cridde01@luther.edu,2156,Koren 319
+"Sociology, Anthropology, and Social Work","Fleming, Sarah",Visiting Assistant Professor of Social Work,flemsa01,flemsa01@luther.edu,1622,
+"Sociology, Anthropology, and Social Work","Frey, Heather",Koren/CFA Administrative Assistant,freyheat,freyheat@luther.edu,1806,Koren 323
+"Sociology, Anthropology, and Social Work","Kunkel, Charlotte",Professor of Sociology,kunkelch,kunkelch@luther.edu,1624,Koren 322
+"Sociology, Anthropology, and Social Work","Nading, Maryna",Professor of Anthropology,bazyma01,bazyma01@luther.edu,1349,Koren 320
+"Sociology, Anthropology, and Social Work","Rhodes, Britt",Professor of Social Work,britt.rhodes,britt.rhodes@luther.edu,1623,Koren 318
+"Sociology, Anthropology, and Social Work","Schlaerth, Christian",Associate Professor of Sociology,schlch02,schlch02@luther.edu,566-687-1280,
+"Sociology, Anthropology, and Social Work","Schmidt, Susan",Associate Professor of Social Work,susan.schmidt,susan.schmidt@luther.edu,1459,Koren 310
+Sports Medicine,"Connor, Emily",WinnMed staff,,,563-382-2911,
+Sports Medicine,"Dietiker, Brenda",WinnMed staff,,,563-382-2911,
+Sports Medicine,"Evelsizer-Olson, John",WinnMed staff,,,563-382-2911,
+Sports Medicine,"Groux, Sarah",WinnMed staff,,,563-382-2911,
+Sports Medicine,"Hayek, Miranda",WinnMed staff,,,563-382-2911,
+Sports Medicine,"Kragness, David",WinnMed staff,kragda01,kragda01@luther.edu,1609,Regents Center 35A
+Sports Medicine,"Lillegraven, McKinley",WinnMed staff,lillmc01,lillmc01@luther.edu,2190,Regents Center 35B
+Sports Medicine,"Pavlat, Whitney",WinnMed staff,pavlwh01,pavlwh01@luther.edu,,
+Sports Medicine,"Reicks, Samantha",WinnMed staff,,,563-382-2911,
+Sports Medicine,"Rooney, Dave",WinnMed staff,,,3031,
+Sports Medicine,"Suckow, Amber",WinnMed staff,suckam01,suckam01@luther.edu,2170,Regents Center 35B
+Student Activities,"Dyer, Jake",Director of Student Activities and Leadership Development,dyerja01,dyerja01@luther.edu,1839,Dahl Centennial Union 266B
+Student Activities,"Franzen, Matthew",Assistant Director of Student Activities,franma06,franma06@luther.edu,1487,Student Union Lounge Office
+Student Activities,"Matth, Erik",Associate Director of Student Activities,matter01,matter01@luther.edu,1567,Dahl Centennial Union 261
+Student Life,"Hibbs, Nan",Director of Community Standards,hibbna01,hibbna01@luther.edu,1008,Dahl Centennial Union 266C
+Student Life,"Thornton, Julie",Dean of Students,julie.thornton,julie.thornton@luther.edu,1020,Dahl Centennial Union 266F
+Student Life,"Yauk, Kari","Admin Asst, Coord of Student Services",yaukka01,yaukka01@luther.edu,1020,Dahl Centennial Union 266
+TRIO Achievement Program,"Hanifl, Jennifer",Director of TRIO Student Support Services,hanije01,hanije01@luther.edu,1475,Preus Library 107C
+TRIO Achievement Program,"Lyons, Cyndi",Administrative and Communication Coordinator,cyndilyons,cyndilyons@luther.edu,1269,Main 27
+TRIO Achievement Program,"Miller-Sontag, Megan",TRIO Student Support Services Advisor and Instructor,millme06,millme06@luther.edu,1473,Preus 107B
+TRIO Achievement Program,"Rupp, Jessica",Trio Student Support Services Advisor,jessica.rupp,jessica.rupp@luther.edu,1122,Preus Library 107A
+Visual and Performing Arts,"Berger, Tom",Theatre and Dance Technical Director,bergerth,bergerth@luther.edu,1619,Center for the Arts 106
+Visual and Performing Arts,"Dintaman, Jeff",Professor of Theatre,dintamje,dintamje@luther.edu,1380,Center for the Arts 102
+Visual and Performing Arts,"Elliott, Kate",Professor of Art History,ellika03,ellika03@luther.edu,2074,Dahl Centennial Union 266A
+Visual and Performing Arts,"Hawley, Jane",Professor of Dance,hawleyja,hawleyja@luther.edu,1694,Center for the Arts 109
+Visual and Performing Arts,"Hedlund, Sarah",Adjunct Faculty in Art,hedlsa01,hedlsa01@luther.edu,1099,
+Visual and Performing Arts,"Lurth, Aaron",Assistant Professor of Art,lurtaa01,lurtaa01@luther.edu,1695,Center for the Arts 105
+Visual and Performing Arts,"Madrigal, Joseph",Associate Professor of Art,madrjo01,madrjo01@luther.edu,1114,Center for the Arts 108
+Visual and Performing Arts,"Merritt, Richard",Professor of Art,merritri,merritri@luther.edu,1290,Center for the Arts 116
+Visual and Performing Arts,"Moore, Ben",Professor of Art,benmoore,benmoore@luther.edu,1112,Center for the Arts 107
+Visual and Performing Arts,"Sander-Palmer, Sharon",Costume Shop Supervisor,sandsh03,sandsh03@luther.edu,1325,Center for the Arts 222
+Visual and Performing Arts,"Vrtis, Robert",Associate Professor of Theatre,vrtis,vrtis@luther.edu,1218,Center for the Arts 110
+Wellness,"McNicoll, Molly",Nena Amundson Distinguished Professor,mcnimo01,mcnimo01@luther.edu,1257,Sampson Hoffland Lab 190C
+Wellness,"Wendt, Bergen",Assistant Director of Wellness,gardbe02,gardbe02@luther.edu,1907,Dahl Centennial Union 102

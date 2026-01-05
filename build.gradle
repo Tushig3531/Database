@@ -1,0 +1,33 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+dependencies {
+    implementation 'com.github.javafaker:javafaker:1.0.2'
+    implementation 'org.xerial:sqlite-jdbc:3.50.3.0'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.13.4'
+}
+
+application {
+    mainClass = 'luther.Main'
+}
+
+tasks.named('run') {
+    workingDir = projectDir
+}
+
+test {
+    useJUnitPlatform()
+}

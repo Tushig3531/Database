@@ -1,0 +1,48 @@
+id,department,name,program_code,offers_major,offers_minor,source_file
+1,Religion,Religion,BA.REL,TRUE,TRUE,program-02b35a39-f481-4848-a3f2-426cc6291950.pdf
+2,"Economics, Accounting, and Management",Economics,BA.ECON,TRUE,TRUE,program-06e4a41c-bceb-46a5-b931-f87daa32e171.pdf
+3,"Sociology, Anthropology, and Social Work",Anthropology,BA.ANTH,TRUE,TRUE,program-10e13564-d1e2-4a41-b990-7f28fbc76caf.pdf
+4,Education,Elementary Education,BA.ELED,TRUE,FALSE,program-18da15d6-0337-413c-8ca0-c03d9a9a6d4c.pdf
+5,Health and Exercise Science,Exercise Science,BA.ES,TRUE,TRUE,program-1ff6d555-3d18-462a-9dda-c288713d92b2.pdf
+6,Psychology,Counseling,BA.COUN,FALSE,TRUE,program-25oAseICLWlqZEewXkTt.pdf
+7,"Economics, Accounting, and Management",Management,BA.MGT,TRUE,TRUE,program-2692e79d-67a8-42ac-887d-fa81b9833266.pdf
+8,"Sociology, Anthropology, and Social Work",Social Work,BA.SW,TRUE,FALSE,program-33630020-e6b1-482c-89b7-bd5154447f6f.pdf
+9,"Economics, Accounting, and Management",Marketing,BA.MKT,TRUE,TRUE,program-35826389-b37f-4263-9046-e921fa417acf.pdf
+10,Global Health,Global Health,BA.GH,TRUE,FALSE,program-42e91dec-5e81-43d7-9023-91b737313c42.pdf
+11,English,English,BA.ENG,TRUE,TRUE,program-4bcfc4b9-e564-4746-8256-231dc52bc9a5.pdf
+12,Psychology,Psychology,BA.PSYC,TRUE,TRUE,program-5630b41f-62c6-4cc9-86a3-98cb1aa2dea6.pdf
+13,"Economics, Accounting, and Management",Law & Values,BA.LV,TRUE,FALSE,program-568be593-408b-4f57-8370-71cd8ae4e455.pdf
+14,Physics,Engineering Science,BA.ENGR,TRUE,FALSE,program-5a22ac62-74a9-4e30-adbc-e99b954c2a48.pdf
+15,Modern Languages and Cultures,Spanish,BA.SPAN,TRUE,TRUE,program-5b001f28-8841-4705-8694-4210ee4d7743.pdf
+16,Biology,Biology,BA.BIO1,TRUE,TRUE,program-5dea5b1f-25ca-4d9f-a4a9-596c91e62efa.pdf
+17,Philosophy,Philosophy,BA.PHIL,FALSE,TRUE,program-649e6bdd-354a-4b4f-b9fa-83501b4609c8.pdf
+18,History,History,BA.HIST1,TRUE,TRUE,program-6b34b2ab-84e6-4083-9458-4430875817fa.pdf
+19,Modern Languages and Cultures,French,BA.FREN,TRUE,TRUE,program-6b72d073-a26e-4bc4-8ee1-386b87bf755b.pdf
+20,Modern Languages and Cultures,Nordic Studies,BA.NORST,TRUE,TRUE,program-6bb1de1e-4fb6-4cd7-94a5-d6e2cd638026.pdf
+21,Visual and Performing Arts,Theatre,BA.THE,TRUE,TRUE,program-736d0b60-c953-43d7-a1fb-a7b8bb609e91.pdf
+22,"Economics, Accounting, and Management",Accounting,BA.ACCTG,TRUE,FALSE,program-78fab645-8dc4-4fbe-9c24-6996aacd0809.pdf
+23,Nursing,Nursing,BA.NURS,TRUE,FALSE,program-7d4c7d89-f322-486e-9e89-63f3e746b6d4.pdf
+24,"Sociology, Anthropology, and Social Work",Sociology,BA.SOC,TRUE,TRUE,program-7e61c18d-172c-4da6-9f7b-d72b8c4537ad.pdf
+25,Health and Exercise Science,Neuroscience,BA.NEUR,TRUE,FALSE,program-851a3e28-8f79-44ca-ae59-e6f58eb3f685.pdf
+26,Visual and Performing Arts,Art History - Not Currently Accepting Students,BA.ARTH,TRUE,TRUE,program-8dsCx0RdQXYjK8mFVVzX.pdf
+27,Physics,Physics,BA.PHYS,TRUE,TRUE,program-91831ba1-b7b3-471d-84d8-c822c6e39c9e.pdf
+28,Visual and Performing Arts,Art,BA.ART,TRUE,TRUE,program-95c2348c-07e8-4536-b2e1-0be99295452f.pdf
+29,Visual and Performing Arts,Dance,BA.DAN,FALSE,TRUE,program-FhnLXxOgF3IqKNMbMpDC.pdf
+30,Communication Studies,Journalism,BA.JOUR,FALSE,TRUE,program-Qh3yj61OV5k4fHDkIMZF.pdf
+31,Health and Exercise Science,Applied Leadership Studies,BA.AL,FALSE,TRUE,program-QlZxZsM48poRIHyRaWuP.pdf
+32,History,Museum Studies,BA.MUST,FALSE,TRUE,program-R1cJ55udF3pfSIXgEs8i.pdf
+33,Communication Studies,Communication Studies,BA.COMS,TRUE,TRUE,program-b0143965-44ef-4a67-a391-cb7dced70ad0.pdf
+34,Chemistry,Chemistry,BA.CHEM,TRUE,TRUE,program-bd5dc9b6-90cd-4a0e-8273-6dbc630c0cab.pdf
+35,Identity Studies,Africana Studies,BA.AFRS,FALSE,TRUE,program-c0ea1e93-a67f-4905-930c-0eb8f47b57ef.pdf
+36,Identity Studies,Identity Studies,BA.IDS,TRUE,TRUE,program-c68d63fc-c75e-4076-b187-5a0c0e3ebc29.pdf
+37,Environmental Studies,Environmental Studies,BA.ENVS1,TRUE,TRUE,program-cbdca2e8-cf01-4553-8b68-af95affa1053.pdf
+38,History,Classics,BA.CLAS1,FALSE,TRUE,program-cc016892-dcd5-441a-bc8c-63b220cd3b99.pdf
+39,Music,Music,BA.MUS,TRUE,TRUE,program-cc11616b-f534-469e-99a9-ffa8b9a4fd21.pdf
+40,Computer Science,Data Science,BA.DS,TRUE,TRUE,program-d646e5b6-0ef4-49fb-a565-f79d51495b61.pdf
+41,Computer Science,Computer Science,BA.CS,TRUE,TRUE,program-e22ab440-3526-466e-a65b-52e226a2b16a.pdf
+42,Visual Communication,Visual Communication,BA.VC,TRUE,TRUE,program-e40760be-ff27-4a3f-a60f-3f03488b960f.pdf
+43,International Studies,International Studies,BA.INTL,TRUE,FALSE,program-e98a7a75-f651-40e5-8118-0162db23b3c3.pdf
+44,Modern Languages and Cultures,German,BA.GER,TRUE,TRUE,program-f132f7b7-d1ac-480a-bed3-4d8027281999.pdf
+45,Music,Musical Theatre,BA.MTHE,TRUE,TRUE,program-qkroVZv0xIWQiDMS1ibL.pdf
+46,Mathematics,Mathematics,BA.MATH,TRUE,TRUE,program-3e90975e-d905-42f9-b59f-471aa730902a.pdf
+47,Political Science,Political Science,BA.POLS1,TRUE,FALSE,program-6c710bf4-10cc-47f0-807a-c91e65fd903a.pdf
